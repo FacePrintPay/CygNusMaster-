@@ -1,6 +1,13 @@
-node_modules/
 .env
-*.log
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+node_modules/
 __pycache__/
-.vercel
+.venv/
+*.sqlite
+*.db
+*.log
 *.bak

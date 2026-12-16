@@ -1,35 +1,13 @@
 # CygNusMaster-
 
-- contributing.md
-- implementation.md
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
-- src/10.21a8d5e7aa09c77a24ca.looka.js
-- src/8.8ec4dac799489daeb8ca.looka.js
-- src/CustomEase.min.js
-- src/ScrollToPlugin.min.js
-- src/ScrollTrigger.min.js
-- src/ad_status.js
-- src/analytics.js
-- src/base.js
-- src/cast_sender(1).js
-- src/cast_sender.js
-- src/cookienotificationbar.min.js
-- src/embed.js
-- src/godocs.js
-- src/gsap.min.js
-- src/gtm.js
-- src/hammer.min.js
-- src/iPEf94t7kg41AT9t4roGKH7lRPlVKxurQ2Q3DUZ2d_o.js
-- src/jquery.js
-- src/main.03ee8949a33a01d9076c.looka.js
-- src/main.js
-- src/masonry.pkgd.min.js
-- src/playground.js
-- src/remote.js
-- src/three.min.js
-- src/www-embed-player.js
-- src/www-widgetapi.js
+**Sovereign AIOS Node** • `FacePrintPay/CygNusMaster-` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=CygNusMaster-&repo=FacePrintPay/CygNusMaster-)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=CygNusMaster-&repo=FacePrintPay/CygNusMaster-)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/CygNusMaster-_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (203 Files)
+`{"HTML": 12, "CSS": 22, "JS": 26, "SQL": 1, "Shell": 1, "Go": 75}`

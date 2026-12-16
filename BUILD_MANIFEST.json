@@ -1,0 +1,11 @@
+{
+  "node": "CygNusMaster-",
+  "repo": "FacePrintPay/CygNusMaster-",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/CygNusMaster-_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 203,
+  "ts": "2026-12-16T12:58:17Z"
+}
