@@ -1,7 +1,14 @@
 {
   "repo": "FacePrintPay/CygNusMaster-",
+  "stack": [
+    ".go(75)",
+    ".js(27)",
+    ".css(23)",
+    ".webp(21)",
+    ".png(16)"
+  ],
   "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/CygNusMaster-` \u2022 License: `Apache-2.0",
-  "file_count": 217,
+  "file_count": 218,
   "vercel_url": "https://cyg-nus-master.vercel.app",
   "total_recall_matches": [
     "recovered://ALL-FILES/termux_home/c25_aios/modules/CygNusMaster-/README.md",
@@ -17,5 +24,5 @@
     "recovered://ALL-FILES/termux_home/github_sync/CygNusMaster-/contributing.md",
     "recovered://ALL-FILES/termux_home/github_sync/CygNusMaster-/implementation.md"
   ],
-  "synced_at": "2026-12-21T20:58:43.267252"
+  "synced_at": "2026-12-21T21:04:51.722078"
 }
